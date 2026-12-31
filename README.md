@@ -1,6 +1,6 @@
 # Hi, I'm Anurag
 
-I build voice AI agents and test firmware for an autonomous aircraft. Electronics and Communication engineer (B.E. 2026), R&D Engineer at Carbine Systems.
+I build voice AI agents and test flight firmware. Electronics and Communication engineer (B.E. 2026), R&D Engineer at Carbine Systems.
 
 ## Open this one first
 
@@ -20,4 +20,4 @@ Python, TypeScript, C/C++ · LiveKit, OpenAI API, RAG · Docker, Azure, AWS · E
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/anuragugargol/) · anuragugargol@gmail.com
+[Portfolio](https://anuragu03.github.io) · [LinkedIn](https://www.linkedin.com/in/anuragugargol/) · anuragugargol@gmail.com
