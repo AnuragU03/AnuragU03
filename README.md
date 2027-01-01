@@ -31,6 +31,7 @@ The hard part: live audio broke each time the microphone reconnected. **[What wa
 |---|---|
 | [Voice search in Indian languages](https://github.com/AnuragU03/HHGoa/tree/main/voicerag) ([live demo](https://menoone-voicerag.hf.space)) | Ask a question by voice, get an answer from documents. 13 ms worst case on a GPU, but over the 200 ms limit on a normal CPU. Hacker House Goa 2026 |
 | [AccessMatch](https://github.com/AnuragU03/PwD-Jobs) | Matches people with disabilities to jobs and employers, with voice input. **3rd place** |
+| [VillageStay](https://github.com/AnuragU03/VillageStay) | Team project for rural tourism. Searches the web for a village, then uses Gemini to list its attractions, food and activities. Infosys hackathon, **top 10 local finalist** |
 | [Seppa](https://github.com/AnuragU03/NASA) | Air quality dashboard built around NASA TEMPO satellite data. The README says which parts are real and which are simulated |
 
 ## More projects
@@ -40,7 +41,6 @@ The hard part: live audio broke each time the microphone reconnected. **[What wa
 | [Price comparison](https://github.com/AnuragU03/Major) | Final-year project. Compares prices across Amazon, Flipkart, Croma and Reliance Digital | Python, Selenium |
 | [EngineOps](https://github.com/AnuragU03/RAZOR) | Turns a repo or a failing CI run into documentation or a bug-fix pull request. Built with an AI coding agent | FastAPI, React |
 | [CreativeSwipe](https://github.com/AnuragU03/Swipe) | Teams share designs and collect feedback through a link | React, Node.js |
-| [VillageStay](https://github.com/AnuragU03/VillageStay) | Team project. Rural tourism platform with AI suggestions | Next.js |
 | [Secure chat](https://github.com/AnuragU03/secure-chat-app) | Team project. Private chat with end-to-end encryption | React, Socket.io |
 | [NewsWave](https://github.com/AnuragU03/NewsWave) | News reader with AI-sorted stories | Next.js, Firebase |
 | [CyberGuard](https://github.com/AnuragU03/CyberGuard) | Security dashboard with sign-in | React, Express, MongoDB |
