@@ -31,7 +31,7 @@ The hard part: live audio broke each time the microphone reconnected. **[What wa
 |---|---|
 | [Voice search in Indian languages](https://github.com/AnuragU03/HHGoa/tree/main/voicerag) ([live demo](https://menoone-voicerag.hf.space)) | Ask a question by voice, get an answer from documents. 13 ms worst case on a GPU, but over the 200 ms limit on a normal CPU. Hacker House Goa 2026 |
 | [AccessMatch](https://github.com/AnuragU03/PwD-Jobs) | Matches people with disabilities to jobs and employers, with voice input. **3rd place** |
-| [VillageStay](https://github.com/AnuragU03/VillageStay) | Team project for rural tourism. Searches the web for a village, then uses Gemini to list its attractions, food and activities. Infosys hackathon, **top 10 local finalist** |
+| [VillageStay](https://github.com/AnuragU03/VillageStay) | Team project for rural tourism, with a RAG system built around a knowledge graph. 299 nodes and 1,155 edges link villages to their attractions and local specialties. Web search and Gemini add fresh details. Infosys hackathon, **top 10 local finalist** |
 | [Seppa](https://github.com/AnuragU03/NASA) | Air quality dashboard built around NASA TEMPO satellite data. The README says which parts are real and which are simulated |
 
 ## More projects
